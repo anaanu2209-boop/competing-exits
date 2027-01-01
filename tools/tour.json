@@ -1,0 +1,40 @@
+{
+  "title": "First events",
+  "slug": "events",
+  "compose": "anushka-002-first-events",
+  "port": 8772,
+  "cases": [
+    {
+      "name": "Year eight, coding sensitivity",
+      "controls": {},
+      "expect": {
+        "current.aj": 0.41521354667,
+        "current.scenario": 0.43112598065,
+        "current.gap_pp": 1.5912433978,
+        "current.risk": 80,
+        "first": 7
+      }
+    },
+    {
+      "name": "Keep the transplant codes",
+      "controls": {
+        "masked": 0
+      },
+      "expect": {
+        "current.gap_pp": 0,
+        "current.flag": "Below margin"
+      }
+    },
+    {
+      "name": "Year ten, limited follow-up",
+      "controls": {
+        "year": 10
+      },
+      "expect": {
+        "current.gap_pp": 3.0878553376,
+        "current.risk": 35,
+        "current.flag": "Sparse"
+      }
+    }
+  ]
+}

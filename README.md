@@ -2,6 +2,8 @@
 
 How much does a missing transplant code change the reported risk of death before transplant?
 
+**New here?** Open this clone in Codex and type **`setup`**. You’ll get an explanation in plain language, a technical research walkthrough, Docker checks and a guided experiment. For a terminal start run `python3 tools/setup.py` or follow the [step-by-step guide](SETUP.md).
+
 **002 · bio-stats1 · Provisional pilot**
 
 Competing risks · Mayo PBC cohort · 418 participants
